@@ -49,12 +49,17 @@ Source System  →  STG (Staging)  →  DWH (Star Schema)  →  SSAS (Cube)  →
 
 ## ⭐ Data Model (Star Schema)
 
-**Dimensions:** `Address`, `Book`, `Author`, `Customer`, `Shipping_Method`, `Date`, `Time`
+![DWH Data Model](Pictures/DWH_Modeling.png)
+
+**Dimensions:** `Address`, `Book`, `Author`, `Customer`, `Shipping_Method`, `Dim_Date`, `Dim_Time`
 **Bridges (many-to-many):** `Bridge_Book_Author`, `Bridge_Customer_Address`
-**Facts:** `Fact_Orders`, `Fact_Order_History`
+**Facts:**
+- `Fact_Orders` – order-line grain, linked to `Book`, `Customer`, `Address`, `Shipping_Method`, `Dim_Date`, `Dim_Time`
+- `Fact_Order_History` – order lifecycle tracking with multiple role-playing date keys (`order_received_date_key`, `pending_delivery_date_key`, `delivery_in_progress_date_key`, `delivered_date_key`, `cancelled_date_key`, `returned_date_key`), all referencing `Dim_Date`
 
 Key design choices:
-- **Slowly Changing Dimensions (SCD Type 2)** implemented on all dimension tables (`start_date`, `end_date`, `is_current`) to track historical attribute changes.
+- **Role-playing dimension**: `Dim_Date` is reused multiple times in `Fact_Order_History` to track each stage of an order's lifecycle (received → pending → in progress → delivered / cancelled / returned).
+- **Slowly Changing Dimensions (SCD Type 2)** implemented on all dimension tables (`start_date`, `end_date`) to track historical attribute changes.
 - **Surrogate keys** (`*_sk`) used throughout for full independence from source system IDs.
 - **Watermark-based incremental loading** (`STG.etl_watermark`) to track last successful load per table and support incremental ETL runs.
 - **Data quality separation**: invalid vs. valid records isolated in staging (`order_history_invalid_records` / `order_history_valid_records`).
