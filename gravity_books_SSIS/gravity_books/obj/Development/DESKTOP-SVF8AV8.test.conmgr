@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-SVF8AV8.test"
+  DTS:DTSID="{D2F06A55-0521-492F-8EA1-097975F15494}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-SVF8AV8;Initial Catalog=test;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-gravity_books-{D2F06A55-0521-492F-8EA1-097975F15494}DESKTOP-SVF8AV8.test;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

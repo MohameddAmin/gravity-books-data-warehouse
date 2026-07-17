@@ -1,0 +1,590 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="4/9/2026 10:10:09 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-SVF8AV8"
+  DTS:CreatorName="DESKTOP-SVF8AV8\Dell"
+  DTS:DTSID="{77A7D6AA-2F04-4F8F-8EE0-9275BA132252}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Main"
+  DTS:PackageType="5"
+  DTS:VersionBuild="25"
+  DTS:VersionGUID="{145FA875-486D-4897-A083-AB9B227AFD47}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[LocalHost.gravity_books2]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{3B4C0B47-7CF7-4FFF-9EC4-C08131B35E59}"
+      DTS:ObjectName="LocalHost.gravity_books2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=.;Initial Catalog=gravity_books2;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package-{3B4C0B47-7CF7-4FFF-9EC4-C08131B35E59}LocalHost.gravity_books2;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Load Dimensions"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{30234FEC-5AA4-485A-973C-A422C8A664A5}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load Dimensions">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Address Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{22c66728-e94a-422d-bae9-f1d37dc471a9}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Address Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Address.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Author Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{37b370f5-9fbe-4cd2-a962-4b98626484d8}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Author Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Author.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Book Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{16cf3526-d11a-4a96-b4fd-8d6ee5dc4199}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Book Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Book.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Bridge_Book_Author Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{3AEA115A-2CC0-4A81-8D48-BB0609BCB58F}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Bridge_Book_Author Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Bridge_Book_Author.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Bridge_Customer_Address Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{86BF4BC9-3287-44F7-97B9-D5C703C9F2D1}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Bridge_Customer_Address Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Bridge_Customer_Address.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Customer Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{3697aeea-05f6-4052-8ae2-1b692d5751b4}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Customer Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Customer.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Dimensions\Execute Shipping_Method Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{ea2de290-cc14-4ab3-a02c-d5bf81e25b82}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Shipping_Method Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>shipping_method.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint]"
+          DTS:CreationName=""
+          DTS:DTSID="{DFC987C5-96D3-46AF-81A3-2D95A87BAAB8}"
+          DTS:From="Package\Load Dimensions\Execute Customer Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint"
+          DTS:To="Package\Load Dimensions\Execute Address Package" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{BE8D712B-263A-4E98-860A-29C53CB0DC15}"
+          DTS:From="Package\Load Dimensions\Execute Address Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 1"
+          DTS:To="Package\Load Dimensions\Execute Author Package" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint 2]"
+          DTS:CreationName=""
+          DTS:DTSID="{8E641393-B10E-49E6-AF1E-EA6D32DE4838}"
+          DTS:From="Package\Load Dimensions\Execute Author Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 2"
+          DTS:To="Package\Load Dimensions\Execute Book Package" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint 3]"
+          DTS:CreationName=""
+          DTS:DTSID="{10DE4C6F-0B74-4751-A4E9-19B826658EE3}"
+          DTS:From="Package\Load Dimensions\Execute Book Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 3"
+          DTS:To="Package\Load Dimensions\Execute Bridge_Book_Author Package" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint 4]"
+          DTS:CreationName=""
+          DTS:DTSID="{1D6DF0B1-5217-4FFD-BC28-4848089E3D97}"
+          DTS:From="Package\Load Dimensions\Execute Bridge_Book_Author Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 4"
+          DTS:To="Package\Load Dimensions\Execute Bridge_Customer_Address Package" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Dimensions.PrecedenceConstraints[Constraint 5]"
+          DTS:CreationName=""
+          DTS:DTSID="{57F3ED18-BC4B-4E63-AD8E-9FDAFE0CE9C8}"
+          DTS:From="Package\Load Dimensions\Execute Bridge_Customer_Address Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 5"
+          DTS:To="Package\Load Dimensions\Execute Shipping_Method Package" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Load Fact Tables"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{B50D7FA3-7E48-47B5-B81D-77BFC0823508}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load Fact Tables">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Load Fact Tables\Execute Fact_Order Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{F951C3A1-9592-4609-8606-3A96931E9B24}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Fact_Order Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Fact_Order.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Load Fact Tables\Execute Fact_Order_History Package"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{06D9F64A-0765-4732-9941-EB3F3C04D126}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Execute Fact_Order_History Package"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Fact_Order_History.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Load Fact Tables.PrecedenceConstraints[Constraint]"
+          DTS:CreationName=""
+          DTS:DTSID="{A4BA4E88-8614-4FB6-9167-1EA421B366CA}"
+          DTS:From="Package\Load Fact Tables\Execute Fact_Order Package"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint"
+          DTS:To="Package\Load Fact Tables\Execute Fact_Order_History Package" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{DF322C93-56A1-43B6-AF72-B269D1E2746A}"
+      DTS:From="Package\Load Dimensions"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Load Fact Tables" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="197.6,41.6"
+          Id="Package\Load Dimensions\Execute Address Package"
+          TopLeft="43.7142857477373,103.152941251544" />
+        <NodeLayout
+          Size="192,41.6"
+          Id="Package\Load Dimensions\Execute Author Package"
+          TopLeft="25.8571428525813,176.564705893078" />
+        <NodeLayout
+          Size="184,41.6"
+          Id="Package\Load Dimensions\Execute Book Package"
+          TopLeft="190.142857488017,234.341176621404" />
+        <NodeLayout
+          Size="256.8,41.6"
+          Id="Package\Load Dimensions\Execute Bridge_Book_Author Package"
+          TopLeft="298.314286354428,161.717646893931" />
+        <NodeLayout
+          Size="284.8,41.6"
+          Id="Package\Load Dimensions\Execute Bridge_Customer_Address Package"
+          TopLeft="286.171429185721,87.8941175538879" />
+        <NodeLayout
+          Size="205.6,41.6"
+          Id="Package\Load Dimensions\Execute Customer Package"
+          TopLeft="28,10.6235295679432" />
+        <NodeLayout
+          Size="242.4,41.6"
+          Id="Package\Load Dimensions\Execute Shipping_Method Package"
+          TopLeft="298.714286290566,10.6235295679431" />
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint]"
+          TopLeft="130.8,52.2235295679432">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="11.7142857477373,50.9294116836003"
+              Start="0,0"
+              End="11.7142857477373,43.4294116836003">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.4647058418002" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.4647058418002"
+                    Point2="0,25.4647058418002"
+                    Point3="4,25.4647058418002" />
+                  <mssgle:LineSegment
+                    End="7.71428574773731,25.4647058418002" />
+                  <mssgle:CubicBezierSegment
+                    Point1="7.71428574773731,25.4647058418002"
+                    Point2="11.7142857477373,25.4647058418002"
+                    Point3="11.7142857477373,29.4647058418002" />
+                  <mssgle:LineSegment
+                    End="11.7142857477373,43.4294116836003" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint 1]"
+          TopLeft="142.514285747737,144.752941251544">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-20.6571428951559,31.8117646415343"
+              Start="0,0"
+              End="-20.6571428951559,24.3117646415343">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,11.9058823207672" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,11.9058823207672"
+                    Point2="0,15.9058823207672"
+                    Point3="-4,15.9058823207672" />
+                  <mssgle:LineSegment
+                    End="-16.6571428951559,15.9058823207672" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-16.6571428951559,15.9058823207672"
+                    Point2="-20.6571428951559,15.9058823207672"
+                    Point3="-20.6571428951559,19.9058823207672" />
+                  <mssgle:LineSegment
+                    End="-20.6571428951559,24.3117646415343" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint 2]"
+          TopLeft="217.857142852581,197.364705893078">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="34.952381302102,36.9764707283261"
+              Start="0,0"
+              End="34.952381302102,29.4764707283261">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="30.952381302102,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="30.952381302102,0"
+                    Point2="34.952381302102,0"
+                    Point3="34.952381302102,4" />
+                  <mssgle:LineSegment
+                    End="34.952381302102,29.4764707283261" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint 3]"
+          TopLeft="311.47619082135,234.341176621404">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="115.238095533077,-31.0235297274734"
+              Start="0,0"
+              End="115.238095533077,-23.5235297274734">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-8.56987842406251" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-8.56987842406251"
+                    Point2="0,-12.5698784240625"
+                    Point3="4,-12.5698784240625" />
+                  <mssgle:LineSegment
+                    End="111.238095533077,-12.5698784240625" />
+                  <mssgle:CubicBezierSegment
+                    Point1="111.238095533077,-12.5698784240625"
+                    Point2="115.238095533077,-12.5698784240625"
+                    Point3="115.238095533077,-16.5698784240625" />
+                  <mssgle:LineSegment
+                    End="115.238095533077,-23.5235297274734" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint 4]"
+          TopLeft="427.642857770074,161.717646893931">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,-32.2235293400432"
+              Start="0,0"
+              End="0,-24.7235293400432">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-24.7235293400432" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Load Dimensions.PrecedenceConstraints[Constraint 5]"
+          TopLeft="428.571429185721,87.8941175538879">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-8.65714289515529,-35.6705879859448"
+              Start="0,0"
+              End="-8.65714289515529,-28.1705879859448">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-13.8352939929724" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-13.8352939929724"
+                    Point2="0,-17.8352939929724"
+                    Point3="-4,-17.8352939929724" />
+                  <mssgle:LineSegment
+                    End="-4.65714289515529,-17.8352939929724" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-4.65714289515529,-17.8352939929724"
+                    Point2="-8.65714289515529,-17.8352939929724"
+                    Point3="-8.65714289515529,-21.8352939929724" />
+                  <mssgle:LineSegment
+                    End="-8.65714289515529,-28.1705879859448" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="621.6,331.2"
+          Size="621.6,374.4"
+          Id="Package\Load Dimensions"
+          TopLeft="2.14285714741857,12.999999988605" />
+        <NodeLayout
+          Size="212.8,41.6"
+          Id="Package\Load Fact Tables\Execute Fact_Order Package"
+          TopLeft="45.6857158168843,11.6176470534612" />
+        <NodeLayout
+          Size="252,41.6"
+          Id="Package\Load Fact Tables\Execute Fact_Order_History Package"
+          TopLeft="32.4857157530228,109.647058702876" />
+        <EdgeLayout
+          Id="Package\Load Fact Tables.PrecedenceConstraints[Constraint]"
+          TopLeft="155.285715784954,53.2176470534612">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,56.4294116494153"
+              Start="0,0"
+              End="0,48.9294116494153">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,48.9294116494153" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="312.8,212"
+          Size="312.8,255.2"
+          Id="Package\Load Fact Tables"
+          TopLeft="657.142858541741,20.8352941183174" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="623.742857147419,200.199999988605">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="33.4000013943224,-51.7647058702876"
+              Start="0,0"
+              End="25.9000013943224,-51.7647058702876">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="12.7000006971612,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="12.7000006971612,0"
+                    Point2="16.7000006971612,0"
+                    Point3="16.7000006971612,-4" />
+                  <mssgle:LineSegment
+                    End="16.7000006971612,-47.7647058702876" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.7000006971612,-47.7647058702876"
+                    Point2="16.7000006971612,-51.7647058702876"
+                    Point3="20.7000006971612,-51.7647058702876" />
+                  <mssgle:LineSegment
+                    End="25.9000013943224,-51.7647058702876" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

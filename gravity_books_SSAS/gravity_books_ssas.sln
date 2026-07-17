@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "gravity_books_ssas", "gravity_books_ssas\gravity_books_ssas.dwproj", "{829C2FDA-506F-4302-98F7-7184F07E0632}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{829C2FDA-506F-4302-98F7-7184F07E0632}.Development|Default.ActiveCfg = Development
+		{829C2FDA-506F-4302-98F7-7184F07E0632}.Development|Default.Build.0 = Development
+		{829C2FDA-506F-4302-98F7-7184F07E0632}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9AA73A29-6F3B-49BC-8CF4-4F3A1FFED546}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,110 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>gravity_books_ssas</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>fMAdlLK04ZZD6rvQ1k3II4rNolY=4/21/2026 1:42:06 AM4/21/2026 1:01:20 AM</TimeStamp>
+        <ID>
+          <String>Gravity Books Project</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>ZCAWa6JUR1FBH7WCmaWG+LPByWI=4/21/2026 1:02:40 AM4/21/2026 1:02:39 AM</TimeStamp>
+        <ID>
+          <String>Gravity Books Project</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>mK/FLeoAN/YF075K5wMi7L8vEkY=4/21/2026 1:03:56 AM4/21/2026 1:03:56 AM</TimeStamp>
+        <ID>
+          <String>Dim_Order</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>cKhd8QeDO36KesNXbh//2jDK6pU=4/21/2026 10:34:47 PM4/21/2026 1:05:07 AM</TimeStamp>
+        <ID>
+          <String>Address</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Dv7J9OREqXU2vMWjH2wqX3Ju8cY=4/21/2026 1:39:02 AM4/21/2026 1:05:07 AM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>7DQQxpsDXlgyQrUYFcH1n3AncfA=4/21/2026 10:34:47 PM4/21/2026 1:05:07 AM</TimeStamp>
+        <ID>
+          <String>Shipping Method</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>9ow4sGrUj9Js4pHBOIjr6N4b2e8=4/21/2026 1:39:02 AM4/21/2026 1:05:07 AM</TimeStamp>
+        <ID>
+          <String>Customer</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>85XmHrwrD/qCnlUOhoE1LPlaOuw=4/21/2026 10:34:47 PM4/21/2026 1:33:13 AM</TimeStamp>
+        <ID>
+          <String>Book</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>1jAyvLVGoSTileWNdcvZjxISVhs=4/21/2026 1:39:02 AM4/21/2026 1:33:40 AM</TimeStamp>
+        <ID>
+          <String>Author</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>WO4/fwTt/ut6rvtFHgODmke38BM=4/21/2026 10:34:47 PM4/21/2026 1:05:07 AMKUf/I5Mc9GARRko2ezIEeTc32Zc=4/21/2026 1:10:05 AM4/21/2026 1:05:07 AM</TimeStamp>
+        <ID>
+          <String>Gravity Books Fact_History</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>aKKfVrga69+G1v/G8L9JfDYcNKg=4/21/2026 10:34:47 PM4/21/2026 1:33:13 AMWUfrh9ybtF8hiU3WSi0lJEZFS7Q=4/21/2026 1:39:02 AM4/21/2026 1:33:13 AM</TimeStamp>
+        <ID>
+          <String>Gravity Books Fact_Orders</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>Gvwja3AF3pWUfZWRTcm57VPekrw=4/21/2026 12:59:54 AM4/21/2026 12:59:54 AM</TimeStamp>
+      <ID>
+        <String>gravity_books_ssas</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-04-23T11:04:22.79Z</LastDeployed>
+</DeploymentSnapshot>

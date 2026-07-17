@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{829C2FDA-506F-4302-98F7-7184F07E0632}|gravity_books_ssas\\gravity_books_ssas.dwproj|C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_History.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{829C2FDA-506F-4302-98F7-7184F07E0632}|gravity_books_ssas\\gravity_books_ssas.dwproj|solutionrelative:gravity_books_ssas\\Gravity Books Fact_History.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829C2FDA-506F-4302-98F7-7184F07E0632}|gravity_books_ssas\\gravity_books_ssas.dwproj|C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_Orders.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{829C2FDA-506F-4302-98F7-7184F07E0632}|gravity_books_ssas\\gravity_books_ssas.dwproj|solutionrelative:gravity_books_ssas\\Gravity Books Fact_Orders.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{f2bd8fb8-fc94-3dae-a733-fd993c73cc87}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Gravity Books Fact_History.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_History.cube",
+              "RelativeDocumentMoniker": "gravity_books_ssas\\Gravity Books Fact_History.cube",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_History.cube [Design]",
+              "RelativeToolTip": "gravity_books_ssas\\Gravity Books Fact_History.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-23T20:17:18.405Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gravity Books Fact_Orders.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_Orders.cube",
+              "RelativeDocumentMoniker": "gravity_books_ssas\\Gravity Books Fact_Orders.cube",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\iti\\project_DWH\\gravity_books_ssas\\gravity_books_ssas\\Gravity Books Fact_Orders.cube [Design]",
+              "RelativeToolTip": "gravity_books_ssas\\Gravity Books Fact_Orders.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-20T23:33:13.982Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
